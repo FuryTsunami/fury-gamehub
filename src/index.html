@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Fury GameHub</title><link rel="stylesheet" href="style.css"></head><body>
+<aside><img src="logo.svg" alt=""><h1>Fury GameHub</h1>
+<button data-view="library" class="on">Library</button><button data-view="store">Steam store</button><button data-view="settings">Settings</button>
+<small>Made by FuryTsunami</small></aside>
+<main><input id="search" placeholder="Search your library"><p id="status"></p><div id="grid"></div>
+<section id="settings" hidden><h2>Connect Steam</h2>
+<input id="key" type="password" placeholder="Your Steam Web API key"><input id="sid" placeholder="Your SteamID64 (17 digits)">
+<button id="save">Save and load library</button>
+<p>Your key is stored on this PC, unencrypted. Your Steam game details must be visible for games to load.</p>
+<h2>Epic Games</h2><p>Installed Epic games appear automatically. Full library login (beta) is not in this version.</p></section></main>
+<script src="app.js"></script></body></html>
