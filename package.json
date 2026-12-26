@@ -1,1 +1,1 @@
-{"name":"fury-gamehub","version":"0.1.0","private":true,"scripts":{"dev":"tauri dev","build":"tauri icon logo.svg && tauri build"},"devDependencies":{"@tauri-apps/cli":"^2"}}
+{"name":"fury-gamehub","version":"1.0.0","private":true,"scripts":{"dev":"tauri dev","build":"tauri icon logo.svg && tauri build"},"devDependencies":{"@tauri-apps/cli":"^2"}}

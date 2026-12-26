@@ -1,6 +1,6 @@
-{"productName":"Fury GameHub","version":"0.1.0","identifier":"com.furytsunami.gamehub",
+{"productName":"Fury GameHub","version":"1.0.0","identifier":"com.furytsunami.gamehub",
 "build":{"frontendDist":"../src"},
 "app":{"withGlobalTauri":true,"windows":[{"title":"Fury GameHub","width":1200,"height":760,"minWidth":900,"minHeight":600}],
-"security":{"csp":"default-src 'self'; img-src 'self' https: data:; connect-src ipc: http://ipc.localhost"}},
+"security":{"csp":"default-src 'self'; img-src 'self' https: data: blob:; media-src blob:; connect-src ipc: http://ipc.localhost"}},
 "bundle":{"active":true,"targets":["nsis"],"publisher":"FuryTsunami","icon":["icons/32x32.png","icons/128x128.png","icons/icon.ico"],
 "windows":{"nsis":{"installerIcon":"icons/icon.ico","installerHooks":"hooks.nsh"}}}}
